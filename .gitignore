@@ -1,24 +1,30 @@
 # Entornos virtuales
 venv/
+.venv/
 
-# Carpeta de dependencias (si instalas localmente en el proyecto)
+# Carpetas de dependencias
 packages/
 lib/
 lib64/
 
-# Bytecode generado al ejecutar scripts
-_pycache_/
+# Bytecode de Python
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
 *.so
 
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
 # Configuraciones de VS Code
 .vscode/
 
-# Carpetas de Mac / Windows
+# Archivos del sistema operativo
 .DS_Store
 Thumbs.db
 
-# SECRETOS
+# Secretos y variables de entorno
 .env
+.env.*
+!.env.example
